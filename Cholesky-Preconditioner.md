@@ -9,7 +9,7 @@ $$
 \end{array}
 $$
 
-For the purposes of this preconditioner, we assume that $P$ is of the form $\text{diag}(p)$ where each $p_i \geq 0$. Based on this, we can factor $P = L^tIL$ where $L = \text{diag}(l)$ and $l_i = \left\{\begin{array{ll}\sqrt{p_i}&\text{if $p_i \gt 0$} \\ 1.0 &\text{otherwise}\end{array}\right.$. This then transforms the problem into
+For the purposes of this preconditioner, we assume that $P$ is of the form $\text{diag}(p)$ where each $p_i \geq 0$. Based on this, we can factor $P = L^tIL$ where $L = \text{diag}(l)$ and $l_i = \left\{\begin{array{ll}\sqrt{p_i}&\text{if} p_i \gt 0 \\ 1.0 &\text{otherwise}\end{array}\right.$. This then transforms the problem into
 
 
 $$
