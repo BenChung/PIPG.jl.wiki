@@ -24,7 +24,7 @@ This then transforms the problem into
 
 $$
 \begin{array}{cc}
-\text{minimize}& \frac{1}{2} z^t L^t I L z + q^t z \\
+\text{minimize}& \frac{1}{2} z^t L^t M L z + q^t z \\
 \text{s.t. } & H z -g \in K, z \in D
 \end{array}
 $$
@@ -33,7 +33,7 @@ we can then further propagate the scaling by defining $z' = L z$,
 
 $$
 \begin{array}{cc}
-\text{minimize}& \frac{1}{2} z'^t I z' + q^t L^{-1} z' \\
+\text{minimize}& \frac{1}{2} z'^t M z' + q^t L^{-1} z' \\
 \text{s.t. } & H L^{-1} z' - g \in K, z' \in L^{-1} D
 \end{array}
 $$
