@@ -37,3 +37,5 @@ $$
 \text{s.t. } & H L^{-1} z' - g \in K, z' \in L^{-1} D
 \end{array}
 $$
+
+The resulting constraint matrix $H L^{-1}$ is then row normalized.
